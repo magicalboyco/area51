@@ -2,6 +2,8 @@
 
 Use this original three-piece sample to check the printer before committing to a full run. It uses no downloaded models. The trial tile edge is 45 mm, the pawn is 18 × 24 mm (diameter × height), and the Priority Override Module is 24 × 4 mm. These are provisional trial dimensions, not measurements of the source assets. The tile marks are gauges, not playable routes.
 
+**Download and import directly:** [tile STL](stl/tile.stl), [pawn STL](stl/pawn.stl), [override STL](stl/override.stl). Import as millimeters at 100% scale. Print two copies of the pawn if testing clearance between neighboring pawns.
+
 Open `fit-coupons.scad` in OpenSCAD. Choose `tile`, `pawn`, or `override` in the Customizer, render with F6, and export STL. Alternatively use:
 
 ```sh
