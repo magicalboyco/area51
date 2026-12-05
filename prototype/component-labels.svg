@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="215.9mm" height="279.4mm" viewBox="0 0 215.9 279.4" role="img" aria-labelledby="title details">
+ <title id="title">Escape Area 51 prototype component labels</title>
+ <desc id="details">US Letter print sheet with four removable component labels, a fit-test record, and a 50 mm scale check.</desc>
+ <rect width="215.9" height="279.4" fill="white"/>
+ <g fill="#17243a" font-family="DejaVu Sans, sans-serif">
+  <text x="18" y="24" font-size="7.8" font-weight="700">ESCAPE AREA 51</text>
+  <text x="18" y="32" font-size="3.8">Prototype component labels and fit-test record</text>
+  <text x="18" y="42" font-size="3.2">US Letter · Print at actual size (100%) · Cut along the dashed lines.</text>
+  <g fill="none" stroke="#48586c" stroke-width=".24" stroke-dasharray="2 1">
+   <rect x="18" y="52" width="86" height="32"/><rect x="112" y="52" width="86" height="32"/>
+   <rect x="18" y="92" width="86" height="32"/><rect x="112" y="92" width="86" height="32"/>
+  </g>
+  <g font-size="3.75" font-weight="700">
+   <text x="23" y="66">Milky Way Navigation Grid</text>
+   <text x="117" y="66">Navigation Circuit Cards</text>
+   <text x="23" y="106">Alien Escapee Tokens</text>
+   <text x="117" y="106">Priority Override Module</text>
+  </g>
+  <g font-size="3.2">
+   <text x="23" y="74">1 board · 6 × 6 sectors</text>
+   <text x="117" y="74">35 cards · 4 paths per card</text>
+   <text x="23" y="114">8 tokens · one per player</text>
+   <text x="117" y="114">1 module · games with 3+ aliens</text>
+   <text x="18" y="157">Printer / material</text>
+   <text x="18" y="173">Slicer profile / time estimate</text>
+   <text x="18" y="189">Tile X × Y / board recess (mm)</text>
+   <text x="18" y="205">Pawn base diameter (mm)</text>
+   <text x="18" y="221">Tile bind or rock? Pawns collide?</text>
+   <text x="18" y="237">Next trial adjustment</text>
+   <text x="18" y="251">Measure between the two ticks: 50 mm.</text>
+  </g>
+  <text x="18" y="143" font-size="5" font-weight="700">FIRST PRINT · RECORD ACTUAL MEASUREMENTS</text>
+  <path d="M88 158H198 M88 174H198 M88 190H198 M88 206H198 M88 222H198 M88 238H198 M18 259H68 M18 256V262 M68 256V262" stroke="#48586c" stroke-width=".3" fill="none"/>
+ </g>
+</svg>
