@@ -4,6 +4,8 @@ Use this original three-piece sample to check the printer before committing to a
 
 **Download and import directly:** [tile STL](stl/tile.stl), [pawn STL](stl/pawn.stl), [override STL](stl/override.stl). Import as millimeters at 100% scale. Print two copies of the pawn if testing clearance between neighboring pawns.
 
+Print the [US Letter component labels and fit-test record](component-labels.svg) at actual size (100%). Check the 50 mm scale line before cutting the labels.
+
 Open `fit-coupons.scad` in OpenSCAD. Choose `tile`, `pawn`, or `override` in the Customizer, render with F6, and export STL. Alternatively use:
 
 ```sh
